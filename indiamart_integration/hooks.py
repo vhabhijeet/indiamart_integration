@@ -109,7 +109,7 @@ app_license = "MIT"
 # }
 scheduler_events = {
 	"cron": {
-       		"*/30 * * * *": [
+       		"*/15 * * * *": [
             		"indiamart_integration.api.cron_sync_lead"
         		]
 		}
